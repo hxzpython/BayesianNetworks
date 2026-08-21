@@ -1,0 +1,12 @@
+Estimated graph (columns = children, nonzero = edge from row to column):
+       0       1       1       0
+       0       0       1       0
+       0       0       0       0
+       0       0       0       0
+
+p-value matrix for each retained edge (only nonzero-graph entries are meaningful):
+        -8 1.248E-10 1.7637E-6        -8
+        -8        -8 0.0001321        -8
+        -8        -8        -8        -8
+        -8        -8        -8        -8
+

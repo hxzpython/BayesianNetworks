@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_getpv2_pvalues",
+  "source_file": "DiNAToCyto07192022.sas",
+  "source_blob_sha": "9cbdabb7f53cd682da26368e6b7f3f9478edffa4",
+  "source_commit": "6f6fef5889e2e14b15ca18de21ddb64bc9d11e40",
+  "notes": "getpv2 (sandwich-estimator p-value matrix for a fitted graph's regression coefficients) copied verbatim from the start/finish module; caller supplies a mock 4-node, 40-observation dataset and a small known graph. Original candidate module for this slot, topsort, could not ship: it uses `goto <label>;` inside the module body, which currently fails to parse in Jenner (filed as EastAgile/jenner-language test 468314, PR #19402, merged)."
+}

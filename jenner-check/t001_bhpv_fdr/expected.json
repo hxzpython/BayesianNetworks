@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-21T06:56:56Z",
+  "_captured_run_id": "r_7b6d76fd91d24b9bbe0c99a513ad44df",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: PROC IML "
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

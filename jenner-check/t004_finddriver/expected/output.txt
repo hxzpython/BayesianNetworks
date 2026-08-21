@@ -1,0 +1,21 @@
+Graph 1 parent matrix:
+       0     0.4       0       0       0
+       0       0     0.7       0       0
+     0.5       0       0       0       0
+       0     0.3       0       0       0
+       0       0       0     0.6       0
+
+Graph 2 parent matrix:
+       0     0.4     0.2       0       0
+       0       0     0.7       0       0
+     0.5       0       0       0       0
+       0       0       0       0       0
+       0       0       0     0.6       0
+
+Differential nodes tested:
+       2
+       4
+
+Driver nodes (parents that differ between graph 1 and graph 2):
+       4
+

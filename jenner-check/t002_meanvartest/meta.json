@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_meanvartest",
+  "source_file": "DiNAToCyto07192022.sas",
+  "source_blob_sha": "9cbdabb7f53cd682da26368e6b7f3f9478edffa4",
+  "source_commit": "6f6fef5889e2e14b15ca18de21ddb64bc9d11e40",
+  "notes": "meanvartest (two-sample mean/variance test with F-test to pick Welch vs pooled t-test) copied verbatim from the start/finish module; caller supplies two mock 10-observation samples at varpvct=0.05 (the script's own default global)."
+}

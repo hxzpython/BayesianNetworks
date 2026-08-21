@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_bhpv_fdr",
+  "source_file": "DiNAToCyto07192022.sas",
+  "source_blob_sha": "9cbdabb7f53cd682da26368e6b7f3f9478edffa4",
+  "source_commit": "6f6fef5889e2e14b15ca18de21ddb64bc9d11e40",
+  "notes": "BHpv (Benjamini-Hochberg FDR procedure) copied verbatim from the start/finish module; caller supplies 10 mock p-values at fdr=0.05 (the script's own default global)."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_finddriver",
+  "source_file": "DiNAToCyto07192022.sas",
+  "source_blob_sha": "9cbdabb7f53cd682da26368e6b7f3f9478edffa4",
+  "source_commit": "6f6fef5889e2e14b15ca18de21ddb64bc9d11e40",
+  "notes": "FindDriver (symmetric-difference-based driver-node finder comparing two graphs' parent sets) copied verbatim from the start/finish module; caller supplies two mock 5-node parent matrices and a small differential-node list."
+}
