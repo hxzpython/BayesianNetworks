@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_quality_metrics",
+  "source_file": "ROC08082023.sas",
+  "source_blob_sha": "d9c5026c34378b88287295163338e0df376a7cb0",
+  "source_commit": "6f6fef5889e2e14b15ca18de21ddb64bc9d11e40",
+  "notes": "quality (graph-recovery scoring: true positive rate, false discovery rate, specificity, correctness) copied verbatim from the start/finish module; caller supplies a mock 5-node true graph and an estimated graph with one correct edge, one reversed edge, one false positive, and one missed edge. Original candidate module for this slot, findgraph2, was set aside: it also uses `goto <label>;` inside the module body (same parser gap as topsort, test 468314), and while one particular run of it happened to parse and return plausible-looking numbers, that success was not reliably reproducible across equivalent goto placements, so its correctness could not be trusted for a shipped bundle."
+}

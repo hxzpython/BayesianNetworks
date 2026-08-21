@@ -1,0 +1,27 @@
+Sample 1:
+     2.1
+     2.4
+     1.9
+     2.6
+       2
+     2.3
+     2.2
+     1.8
+     2.5
+     2.1
+
+Sample 2:
+     3.4
+     3.1
+     3.6
+     2.9
+     3.3
+     3.5
+       3
+     3.2
+     3.7
+     3.4
+
+meanvartest result (mean p-value, variance p-value, min p-value):
+ 1.5965E-8         1 1.5965E-8
+
